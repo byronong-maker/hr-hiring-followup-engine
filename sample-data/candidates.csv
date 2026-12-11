@@ -1,0 +1,6 @@
+candidate_id,name,email,role,stage,hiring_manager,waiting_on,stage_since,reminder_level,status,last_action
+C-101,Alex Rivera,alex@example.com,Care Coordinator,Interview done,Maria Santos,Interview feedback,2026-12-06,0,Waiting,Moved to Interview done
+C-102,Jordan Lee,jordan@example.com,HR Assistant,Interview done,Daniel Cruz,Interview feedback,2026-12-04,0,Waiting,Moved to Interview done
+C-103,Sam Patel,sam@example.com,Referral Specialist,Offer sent,Maria Santos,Candidate reply,2026-12-03,0,Waiting,Offer emailed
+C-104,Taylor Nguyen,taylor@example.com,Billing Clerk,Interview done,Daniel Cruz,Interview feedback,2026-12-01,1,Waiting,Reminder 1 sent
+C-105,Casey Brooks,casey@example.com,Intake Specialist,Hired,Maria Santos,Nothing,2026-11-28,0,Done,Onboarding started
